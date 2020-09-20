@@ -1,4 +1,5 @@
 <details>
+<div markdown="1">
 <summary>#### `/iae/(bbox)/color`</summary>
 ##### Description
 * Todo
@@ -15,4 +16,5 @@
 |method|parameters|explanation|
 |---|---|---|
 |POST|image, token|이미지 바이너리와 토큰|
+</div>
 <details>
