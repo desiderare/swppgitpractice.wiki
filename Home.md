@@ -1,6 +1,7 @@
 <details>
 <div markdown="1">
 <summary>#### `/iae/(bbox)/color`</summary>
+<div markdown="1">
 ##### Description
 * Todo
   * 이미지의 대표색상을 JSON 형태로 반환
