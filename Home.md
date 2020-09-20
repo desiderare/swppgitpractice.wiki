@@ -1,6 +1,5 @@
 <details>
-<div markdown="1">
-<summary>#### `/iae/(bbox)/color`</summary>
+<summary>`/iae/(bbox)/color`</summary>
 <div markdown="1">
 ##### Description
 * Todo
